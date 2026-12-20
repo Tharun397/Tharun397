@@ -17,20 +17,44 @@ I am passionate about software development, application testing, artificial inte
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
-- Python | C++ | Java
-
-**Application Development**
-- Qt | Flutter | HTML | CSS | JavaScript
-
-**Database**
+### 💻 Programming Languages
+- C++
+- Python
+- Java
 - SQL
 
-**Cloud Computing**
-- AWS | Microsoft Azure
+### 🌐 Web Technologies
+- HTML
+- CSS
+- JavaScript
 
-**DevOps & Tools**
-- Linux | Git | GitHub | Docker | Jenkins
+### ☁️ Cloud & DevOps
+- AWS
+- Microsoft Azure
+- Linux
+- Docker
+- Jenkins
+- Git & GitHub
+
+### 🗄️ Databases
+- MySQL
+- SQL
+
+### 🔧 Tools & IDEs
+- Qt Creator
+- Visual Studio
+- VS Code
+- Eclipse
+- Git
+
+** 🤖 Artificial Intelligence & Generative AI
+- Generative AI Fundamentals
+- Prompt Engineering
+- Large Language Models (LLMs) – Basics
+- AI-assisted Software Development
+- AI Tools Integration – Basics
+- Python for AI – Learning
+- Machine Learning Fundamentals – Learning
 
 **Other Skills**
 - Software Testing
@@ -62,7 +86,7 @@ An AI-powered travel chatbot project for train, bus, flight and hotel travel ass
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/Tharun397
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: linkedin.com/in/Tharunkommu
 
 ---
 
